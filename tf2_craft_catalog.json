@@ -1,0 +1,3635 @@
+{
+  "fetched_inventory": false,
+  "source": "https://jh34.net/tf2schema/list.php",
+  "schema_source": "https://jh34.net/tf2schema/schemas/latest/crafthat_names.json",
+  "items": [
+    {
+      "name": "Private Eye",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Team Captain",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Pocket Medic",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hat with No Name",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Dr. Whoa",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Itsy Bitsy Spyer",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "All-Father",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Ornament Armament",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Teufort Tooth Kicker",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Scrap Pack",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Doublecross-Comm",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Professor's Pineapple",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "HazMat Headcase",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Champ Stamp",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Triad Trinket",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Crafty Hair",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "K-9 Mane",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Menpo",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bonedolier",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Exorcizor",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Spooky Sleeves",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Deadliest Duckling",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Mutton Mann",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Buck Turner All-Stars",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Wilson Weave",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Powdered Practitioner",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Macho Mann",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Beep Boy",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Cuban Bristle Crisis",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Frenchman's Formals",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Special Eyes",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Viking Braider",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Weight Room Warmer",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Sub Zero Suit",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Toy Soldier",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Cute Suit",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Deep Cover Operator",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Sole Saviors",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Toowoomba Tunic",
+      "category": "Multi-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Modest Pile of Hat",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Noble Amassment of Hats",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Towering Pillar of Hats",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Dr's Dapper Topper",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Horrific Headsplitter",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "A Rather Festive Tree",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "The Athletic Supporter",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Company Man",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Deus Specs",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Killer Exclusive",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Clan Pride",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Flair!",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hot Dogger",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Photo Badge",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Salty Dog",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Mark of the Saint",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Point and Shoot",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Brown Bomber",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bolgan Family Crest",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Warsworn Helmet",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Merc Medal",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Atomic Accolade",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Balloonicorn",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Awesomenauts Badge",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Human Cannonball",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Marxman",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Vigilant Pin",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Heroic Companion Badge",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Whale Bone Charm",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Crone's Dome",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Executioner",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Rump-o'-Lantern",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Cockfighter",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hitt Mann Badge",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "That '70s Chapeau",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Faerie Solitaire Pin",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tuxxy",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Antlers",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Merc's Muffler",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Reindoonicorn",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Smissmas Wreath",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tough Stuff Muffs",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Brütal Bouffant",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Croft's Crest",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Fortune Hunter",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Crosslinker's Coil",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Breakneck Baggies",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Brotherhood of Arms",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Well-Rounded Rifleman",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hardy Laurel",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Graybanns",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Federal Casemaker",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Virtual Viewfinder",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Cotton Head",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hong Kong Cone",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Dead of Night",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Dictator",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Kiss King",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Neckwear Headwear",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Polar Pullover",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Dark Falkirk Helm",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Law",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Mustachioed Mann",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Baronial Badge",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bruiser's Bandanna",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Eye-Catcher",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Merc's Mohawk",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tipped Lid",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Vive la France",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "MK 50",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Dadliest Catch",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": true
+    },
+    {
+      "name": "Brimstone",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Crown of the Old Kingdom",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tomb Readers",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Pocket Raiders",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Prinny Hat",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Prinny Pouch",
+      "category": "All-class",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Baseball Bill's Sports Shine",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bonk Helm",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Ye Olde Baker Boy",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Troublemaker's Tossle Cap",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Whoopee Cap",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bombing Run",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Milkman",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Flipped Trilby",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Superfan",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hero's Tail",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Sign of the Wolf's School",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Planeswalker Goggles",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bonk Boy",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "El Jefe",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Backwards Ballcap",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hermes",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Stereoscopic Shades",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Big Elfin Deal",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bootie Time",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Boston Boom-Bringer",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Fast Learner",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Front Runner",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Cross-Comm Express",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Dillinger's Duffel",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Fed-Fightin' Fedora",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Track Terrorizer",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Spooky Shoes",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Digit Divulger",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Flight of the Monarch",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Flunkyware",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hanger-On Hood",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tomb Wrapper",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bacteria Blocker",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Beastly Bonnet",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Cheet Sheet",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bigg Mann on Campus",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Caffeine Cooler",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Cool Cat Cardigan",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Delinquent's Down Vest",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Greased Lightning",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Half-Pipe Hurdler",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Flapjack",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Chucklenuts",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Little Drummer Mann",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Runner's Warm-Up",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Scout Shako",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Ticket Boy",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Argyle Ace",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Frickin' Sweet Ninja Hood",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Paisley Pro",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Pomade Prince",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Red Socks",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Southie Shinobi",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Alien Cranium",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": true
+    },
+    {
+      "name": "Biomech Backpack",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": true
+    },
+    {
+      "name": "Xeno Suit",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": true
+    },
+    {
+      "name": "Bootenkhamuns",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Orion's Belt",
+      "category": "Scout",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Stainless Pot",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tyrant's Helm",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Killer's Kabuto",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Sergeant's Drill Hat",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Chieftain's Challenge",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Grenadier's Softcap",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Stout Shako",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Defiant Spartan",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Exquisite Rack",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hero's Hachimaki",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Honcho's Headgear",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Brain Bucket",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Furious Fukaamigasa",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Armored Authority",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Fancy Dress Uniform",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Jumper's Jeepcap",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Lord Cockswain's Novelty Mutton Chops and Pipe",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Lord Cockswain's Pith Helmet",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Stahlhelm",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Infernal Impaler",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Kringle Collection",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Lucky Shot",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Battle Bob",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Conquistador",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Cross-Comm Crash Helmet",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Captain's Cocktails",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Helmet without a Home",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Soldier's Stogie",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "War Pig",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Chief Constable",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Soldier's Slope Scopers",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Doe-Boy",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Cloud Crasher",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Brawling Buccaneer",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Caribbean Conqueror",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Colonial Clogs",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Compatriot",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Founding Father",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hornblower",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Lieutenant Bites",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Rebel Rouser",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Shogun's Shoulder Guard",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Valley Forge",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Whirly Warrior",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Antarctic Parka",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Marshall's Mutton Chops",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Slo-Poke",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Big Daddy",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "First American",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Ground Control",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Killer's Kit",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Gilded Guard",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Classified Coif",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Man in Slacks",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Spook Specs",
+      "category": "Soldier",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Brigade Helm",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Respectless Rubber Glove",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Triboniophorus Tyrannus",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Vintage Merryweather",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Whiskered Gentleman",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Attendant",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Handyman's Handle",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Napper's Respite",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Old Guadalajara",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Madame Dixie",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Prancer's Pride",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Pyromancer's Mask",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Sight for Sore Eyes",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Dead Cone",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Connoisseur's Cap",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hottie's Hoodie",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Stately Steel Toe",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Birdcage",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Cremator's Conscience",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Flamboyant Flamenco",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Little Buddy",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Apparition's Aspect",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Last Breath",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bubble Pipe",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Head Warmer",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Jingle Belt",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Moonman Backpack",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Waxy Wayfinder",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Burning Bongos",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Infernal Orchestrina",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Russian Rocketeer",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Area 451",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Pyrotechnic Tote",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Coffin Kit",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Wraith Wrap",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "DethKapp",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Nose Candy",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Rail Spikes",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Winter Wonderland Wrap",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Person in the Iron Mask",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Breather Bag",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Centurion",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Steel Sixpack",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Mair Mask",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Backpack Broiler",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Burning Bandana",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "El Muchacho",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hive Minder",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Pampered Pyro",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Soot Suit",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Air Raider",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bone Dome",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Pop-Eyes",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Trickster's Turnout Gear",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Blizzard Breather",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tiny Timber",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Toy Tailor",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Trail-Blazer",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Sole Mate",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Combustible Kabuto",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Employee of the Mmmph",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Frymaster",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Gas Guzzler",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Lunatic's Leathers",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Sengoku Scorcher",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Smoking Skid Lid",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Nabler",
+      "category": "Pyro",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Glengarry Bonnet",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Scotsman's Stove Pipe",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hustler's Hallmark",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tippler's Tricorne",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Carouser's Capotain",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Rimmed Raincatcher",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Sober Stuntman",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Prince Tavish's Crown",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Scotch Bonnet",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Samur-Eye",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Reggaelator",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Conjurer's Cowl",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Sultan's Ceremonial",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tam O' Shanter",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Mask of the Shaman",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "A Whiff of the Old Brimstone",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Buccaneer's Bicorne",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tavish DeGroot Experience",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bolgan",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Aladdin's Private Reserve",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Snapped Pupil",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Liquor Locker",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bird-Man of Aberdeen",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bearded Bombardier",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "King of Scotland Cape",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Voodoo JuJu (Slight Return)",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Cool Breeze",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Blind Justice",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tartan Shade",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tartantaloons",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Dark Age Defender",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Black Watch",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Gaelic Garb",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Gaelic Golf Bag",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Glasgow Great Helm",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Stormin' Norman",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tartan Spartan",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Whiskey Bib",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hurt Locher",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Pirate Bandana",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Highland High Heels",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tartan Tyrolean",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bushi-Dou",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Juggernaut Jacket",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Sangu Sleeves",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Stylish DeGroot",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Allbrero",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Frontier Djustice",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Razor Cut",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Seeing Double",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Six Pack Abs",
+      "category": "Demoman",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Officer's Ushanka",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tough Guy's Toque",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hound Dog",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Heavy Duty Rag",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hard Counter",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Pugilist's Protector",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Cadaver's Cranium",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Big Chief",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Coupe D'isaster",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Magnificent Mongolian",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Dread Knot",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Large Luchadore",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Capo's Capper",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Big Steel Jaw of Summer Fun",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Copper's Hard Top",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Security Shades",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Pilotka",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Dragonborn Helmet",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Purity Fist",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Gym Rat",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "One-Man Army",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Outdoorsman",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Cold War Luchador",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "War Head",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Sandvich Safe",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Toss-Proof Towel",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Apparatchik's Apparel",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Soviet Gentleman",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Heavy Artillery Officer's Cap",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Siberian Sophisticate",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Aqua Flops",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Brock's Locks",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Carl",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Heavy's Hockey Hair",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hunger Force",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Pounding Father",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tyurtlenek",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bear Necessities",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bolshevik Biker",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Borscht Belt",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Gabe Glasses",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Heavy-Weight Champ",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Katyusha",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Red Army Robin",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tsarboosh",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Mann of the House",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Minnesota Slick",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bullet Buzz",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Combat Slacks",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Eliminator's Safeguard",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Gone Commando",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Heavy Lifter",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Leftover Trap",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Rat Stompers",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Sammy Cap",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Trash Man",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "War Goggles",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Warmth Preserver",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Little Bear",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Der Maschinensoldaten-Helm",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Die Regime-Panzerung",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Yuri's Revenge",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Jungle Booty",
+      "category": "Heavy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Engineer's Cap",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Texas Slim's Dome Shine",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Texas Ten Gallon",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hotrod",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Safe'n'Sound",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Buckaroo's Hat",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Industrial Festivizer",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Big Country",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Googly Gazer",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Professor's Peculiarity",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Teddy Roosebelt",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hetman's Headpiece",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Ol' Geezer",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Western Wear",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Prairie Heel Biters",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Pip-Boy",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Wingstick",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Builder's Blueprints",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Pencil Pusher",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Virtual Reality Headset",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Brainiac Goggles",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Brainiac Hairpiece",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Stocking Stuffer",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Texas Half-Pants",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Idea Tube",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Pocket Purrer",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Barnstormer",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Grizzled Growth",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Last Straw",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Prize Plushy",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Vox Diabolus",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Pocket Pyro",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Dry Gulch Gulp",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Flared Frontiersman",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Pardner's Pompadour",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Trash Toter",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Gold Digger",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Dogfighter",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Face Full of Festive",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Mister Bubbles",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Antarctic Researcher",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Ein",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Scotch Saver",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Trencher's Topper",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Trencher's Tunic",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Danger",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Egghead's Overalls",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Endothermic Exowear",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Joe-on-the-Go",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Level Three Chin",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Lonesome Loafers",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Peacenik's Ponytail",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Tools of the Trade",
+      "category": "Engineer",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Otolaryngologist's Mirror",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Vintage Tyrolean",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Physician's Procedure Mask",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Gentleman's Gatsby",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Ze Goggles",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Berliner's Bucket Helm",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Blighted Beak",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "German Gonzila",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Geisha Boy",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Grimm Hatte",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Medic's Mountain Cap",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Doctor's Sack",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Planeswalker Helm",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Couvre Corner",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Surgeon's Stahlhelm",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Surgeon's Stethoscope",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Nine-Pipe Problem",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Quadwrangler",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Surgeon's Side Satchel",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Gentleman's Ushanka",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Archimedes",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Medi-Mask",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Combat Medic's Crusher Cap",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Foppish Physician",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Der Wintermantel",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Doc's Holiday",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Weather Master",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Baron von Havenaplane",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Das Fantzipantzen",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Das Feelinbeterbager",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Das Gutenkutteharen",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Das Hazmattenhatten",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Das Maddendoktor",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Das Metalmeatencasen",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Das Naggenvatcher",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Das Übersternmann",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "A Brush with Death",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Medical Mystery",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Slick Cut",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Ward",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Angel of Death",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Mann of Reason",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Nunhood",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Ruffled Ruprecht",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Colonel's Coat",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Dough Puncher",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Fashionable Megalomaniac",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Gaiter Guards",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Heat of Winter",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Heer's Helmet",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Smock Surgeon",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Teutonic Toque",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Chronoscarf",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Medicine Manpurse",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Ze Übermensch",
+      "category": "Medic",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Master's Yellow Belt",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Professional's Panama",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Ritzy Rick's Hair Fixative",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Shooter's Sola Topi",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bloke's Bucket Hat",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Ol' Snaggletooth",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Larrikin Robin",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Crocleather Slouch",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Villain's Veil",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Desert Marauder",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Anger",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Crocodile Smile",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Swagman's Swatter",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Your Worst Nightmare",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Outback Intellectual",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Bushman's Boonie",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Fruit Shoot",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Liquidator's Lid",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Lone Star",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Koala Compact",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Stovepipe Sniper Shako",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Sir Hootsalot",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Cold Killer",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Steel Songbird",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Sydney Straw Boat",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Birdman of Australiacatraz",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Cobber Chameleon",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Falconer",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Wet Works",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Brim-Full of Bullets",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Chronomancer",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Li'l Snaggletooth",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Extra Layer",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Five-Month Shadow",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Golden Garment",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Snow Scoper",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Archer's Groundings",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Huntsman's Essentials",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Criminal Cloak",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Dread Hiding Hood",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Scoper's Smoke",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Triggerman's Tacticals",
+      "category": "Sniper",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Backbiter's Billycock",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Camera Beard",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Magistrate's Mullet",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Frenchman's Beret",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Familiar Fez",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Détective Noir",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Le Party Phantom",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Noh Mercy",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Charmer's Chapeau",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Janissary Ketche",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Cosa Nostra Cap",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Made Man",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Rogue's Col Roule",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Nanobalaclava",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Counterfeit Billycock",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "L'Inspecteur",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Spectre's Spectacles",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Dashin' Hashshashin",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Sneaky Spats of Sneaking",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Business Casual",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Hat of Cards",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Distinguished Rogue",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Lacking Moral Fiber Mask",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Scarecrow",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Cut Throat Concierge",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Pom-Pommed Provocateur",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "After Dark",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Belgian Detective",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Blood Banker",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Harmburg",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Rogue's Brogues",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Escapist",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "L'homme Burglerre",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Backstabber's Boomslang",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Napoleon Complex",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Au Courant Assassin",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Aviator Assassin",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Rogue's Robe",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Sky Captain",
+      "category": "Spy",
+      "recipe": "Стандартная ковка",
+      "restricted": false
+    },
+    {
+      "name": "Saxton Hale Mask",
+      "category": "All-class",
+      "recipe": "Особый рецепт",
+      "restricted": false
+    },
+    {
+      "name": "SpaceChem Pin",
+      "category": "All-class",
+      "recipe": "Особый рецепт",
+      "restricted": false
+    },
+    {
+      "name": "Spine-Tingling Skull",
+      "category": "All-class",
+      "recipe": "Особый рецепт",
+      "restricted": false
+    },
+    {
+      "name": "Spine-Cooling Skull",
+      "category": "All-class",
+      "recipe": "Особый рецепт",
+      "restricted": false
+    },
+    {
+      "name": "Spine-Twisting Skull",
+      "category": "All-class",
+      "recipe": "Особый рецепт",
+      "restricted": false
+    }
+  ],
+  "classification_source": "https://jh34.net/tf2schema/schemas/latest/crafthat_classes.json",
+  "checked_against_valve_schema_mirror_on": "2026-11-01",
+  "inventory_verified": false,
+  "maker_attribute_defindex": 228
+}
